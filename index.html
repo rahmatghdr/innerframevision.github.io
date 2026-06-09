@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inner Frame Vision</title>
+
+<style>
+
+body{
+    margin:0;
+    min-height:100vh;
+    background:linear-gradient(to bottom,#666666 0%,#000000 45%,#000000 100%);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    font-family:Arial,sans-serif;
+}
+
+.top-marker{
+    margin-top:60px;
+    width:60px;
+}
+
+.main-frame{
+    width:650px;
+    max-width:80vw;
+    margin-top:60px;
+    transition:0.3s;
+}
+
+.main-frame:hover{
+    transform:scale(1.01);
+}
+
+.bottom-marker{
+    margin-top:80px;
+    width:60px;
+}
+
+.footer{
+    max-width:900px;
+    width:80%;
+    color:#9b7843;
+    font-size:12px;
+    line-height:1.6;
+    margin-top:120px;
+    margin-bottom:50px;
+}
+
+.placeholder{
+    width:650px;
+    height:850px;
+    max-width:80vw;
+    background:#111;
+    border:4px solid #7c5a2f;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#9b7843;
+    font-size:28px;
+    text-align:center;
+}
+
+.small-placeholder{
+    width:60px;
+    height:80px;
+    background:#111;
+    border:2px solid #7c5a2f;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="small-placeholder"></div>
+
+<a href="grid.html">
+<div class="placeholder">
+MAIN FRAME IMAGE
+</div>
+</a>
+
+<div class="small-placeholder" style="margin-top:80px;"></div>
+
+<div class="footer">
+© IFVision | Inner Frame Vision® All rights reserved.<br>
+Inner Frame Vision® is an original artistic method, perceptual system, and international multimedia publishing framework.
+</div>
+
+</body>
+</html>
