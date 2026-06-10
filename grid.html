@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Inner Frame Vision — Gallery</title>
+
+<style>
+
+html, body{
+
+    margin:0;
+
+    min-height:100%;
+
+    background:linear-gradient(to bottom,#666666 0%,#000000 45%,#000000 100%);
+
+    font-family:Arial, sans-serif;
+
+    color:#9b7843;
+
+}
+
+body{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.logo{
+
+    width:60px;
+
+    margin-top:60px;
+
+    margin-bottom:70px;
+
+}
+
+.gallery{
+
+    width:80vw;
+
+    max-width:1000px;
+
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:38px;
+
+    margin-bottom:90px;
+
+}
+
+.gallery a{
+
+    display:block;
+
+    border:3px solid #7c5a2f;
+
+    background:#111;
+
+    overflow:hidden;
+
+    transition:0.3s;
+
+}
+
+.gallery a:hover{
+
+    transform:scale(1.03);
+
+}
+
+.gallery img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+.footer{
+
+    max-width:900px;
+
+    width:80%;
+
+    color:#9b7843;
+
+    font-size:12px;
+
+    line-height:1.6;
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+@media (max-width:800px){
+
+    .gallery{
+
+        grid-template-columns:1fr;
+
+        width:82vw;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<img src="LOg.png" class="logo">
+
+<div class="gallery">
+
+    <a href="work1.html"><img src="F0335E5F-ABA0-4EF6-9AF2-953A6A72FF57_1_105_c.jpeg"></a>
+
+    <a href="work2.html"><img src="F0335E5F-ABA0-4EF6-9AF2-953A6A72FF57_1_105_c.jpeg"></a>
+
+    <a href="work3.html"><img src="F0335E5F-ABA0-4EF6-9AF2-953A6A72FF57_1_105_c.jpeg"></a>
+
+    <a href="work4.html"><img src="F0335E5F-ABA0-4EF6-9AF2-953A6A72FF57_1_105_c.jpeg"></a>
+
+    <a href="work5.html"><img src="F0335E5F-ABA0-4EF6-9AF2-953A6A72FF57_1_105_c.jpeg"></a>
+
+    <a href="work6.html"><img src="F0335E5F-ABA0-4EF6-9AF2-953A6A72FF57_1_105_c.jpeg"></a>
+
+    <a href="work7.html"><img src="F0335E5F-ABA0-4EF6-9AF2-953A6A72FF57_1_105_c.jpeg"></a>
+
+    <a href="work8.html"><img src="F0335E5F-ABA0-4EF6-9AF2-953A6A72FF57_1_105_c.jpeg"></a>
+
+    <a href="work9.html"><img src="F0335E5F-ABA0-4EF6-9AF2-953A6A72FF57_1_105_c.jpeg"></a>
+
+</div>
+
+<div class="footer">
+
+© IFVision | Inner Frame Vision®<br><br>
+
+Cinema • Literature • Visual Art<br>
+
+Exploring the architecture of human consciousness.
+
+</div>
+
+</body>
+
+</html>
